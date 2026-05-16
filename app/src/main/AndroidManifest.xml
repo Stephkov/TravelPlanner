@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED"/>
+
+    <application
+        android:name=".App"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Travelplanner">
+        <activity android:name=".AddActivityActivity"
+            android:exported="false"/>
+        <activity android:name=".AddTripActivity"
+            android:exported="false"/>
+        <activity android:name=".ShareTripActivity"
+            android:exported="false" />
+
+        <activity android:name=".ItineraryActivity"
+            android:exported="false" />
+
+        <activity android:name=".DaysListActivity"
+            android:exported="false" />
+        <activity android:name=".TasksListActivity"
+            android:exported="false"/>
+        <activity
+            android:name=".TripMenuActivity"
+            android:exported="false" />
+        <activity
+            android:name=".FirestoreActivity"
+            android:exported="false" />
+        <activity
+            android:name=".FilesListActivity"
+            android:exported="false" />
+        <activity android:name=".StorageActivity"
+            android:exported="false"/>
+        <activity android:name=".LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

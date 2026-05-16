@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "292983483772",
+    "firebase_url": "https://travelplanner-95af4-default-rtdb.firebaseio.com",
+    "project_id": "travelplanner-95af4",
+    "storage_bucket": "travelplanner-95af4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:292983483772:android:af80061180e02584a308f9",
+        "android_client_info": {
+          "package_name": "com.example.travelplanner"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "292983483772-kbqtm56ph79108hetdgvvuckbqf6d3l3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.travelplanner",
+            "certificate_hash": "c767c4542831868d25bbe8de12f1a5e04a73aeda"
+          }
+        },
+        {
+          "client_id": "292983483772-earp224q8uubgcq8u1lts58od6hi064g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhfKg11znAq986d00pc96gp-YPmE9yzLY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "292983483772-earp224q8uubgcq8u1lts58od6hi064g.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

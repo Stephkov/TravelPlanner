@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Travelplanner</string>
+    <string name="sign_out">Sign out</string>
+    <string name="itinerary">itinerary</string>
+    <string name="files">Files</string>
+    <string name="back">back</string>
+    <string name="tasks">tasks</string>
+    <string name="upload">upload</string>
+    <string name="select_file">select file</string>
+    <string name="share">share with others</string>
+    <string name="trip_name">Trip name</string>
+    <string name="save">Save</string>
+    <string name="end">End date</string>
+    <string name="start">Start date</string>
+    <string name="add">Add</string>
+    <string name="create_trip">Create trip</string>
+    <string name="add_trip">Add the basic details for your new trip</string>
+    <string name="add_activity">Add activity</string>
+    <string name="add_location">Add a location for this activity</string>
+    <string name="activity_location">Activity location</string>
+    <string name="share_trip">Share trip</string>
+    <string name="invite">Invite a friend by email</string>
+    <string name="friend_email">Friend email</string>
+    <string name="no_file_selected">No file selected</string>
+    <string name="task_title">Task title</string>
+    <string name="trip_menu">Trip Menu</string>
+    <string name="choose">Choose what you want to manage</string>
+    <string name="Back">Back</string>
+    <string name="shared">Shared Trip - View Only</string>
+</resources>
